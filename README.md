@@ -1,10 +1,10 @@
 # 💫 Hi 👋, I'm Himanshu  
-## Tech Fundamentals | Learning & Exploration | AI & Data Science ##
+## Full-Stack Development | Intelligent Systems | Learning & Building ##
 
 🎓 Computer Science student focused on understanding and building software systems.  
-🔭 Currently working on strengthening core CS fundamentals and small structured projects.  
+🔭 Currently working on strengthening core CS fundamentals and building practical software projects.
 🌱 Learning backend concepts, clean coding practices, and problem-solving.  
-👯 Open to collaboration on meaningful real life projects.  
+👯 Interested in building meaningful real-world software and collaborative projects. 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/himanshuborkar) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:himanshuborkar45@gmail.com) 
